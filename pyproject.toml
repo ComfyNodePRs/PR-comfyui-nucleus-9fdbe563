@@ -1,0 +1,9 @@
+[project]
+name = "comfyui-nucleus"
+version = "0.1.0"
+description = "Nucleus Image (MoE diffusion) support for ComfyUI — backport of PR #13471"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+
+[project.urls]
+"Source PR" = "https://github.com/Comfy-Org/ComfyUI/pull/13471"
